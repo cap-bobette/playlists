@@ -31841,4 +31841,127 @@
       <value>7</value>
     </rating>
   </programme>
+  <programme start="20261202033000 +0000" stop="20261202063000 +0000" channel="B4UKadak.in@SD">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3620947358_0_20261015T122514730Z_1_imageprocessorclient-tvplus-linear-6b56cc9f55-nrwxw.jpeg" />
+  </programme>
+  <programme start="20261202014100 +0000" stop="20261202042400 +0000" channel="B4UMovies.in@India">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3624273812_0_20261016T061451946Z_101_imageprocessorclient-tvplus-linear-6b56cc9f55-pxzsk.jpeg" />
+  </programme>
+  <programme start="20261202042400 +0000" stop="20261202071800 +0000" channel="B4UMovies.in@India">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3624273812_0_20261016T061451946Z_101_imageprocessorclient-tvplus-linear-6b56cc9f55-pxzsk.jpeg" />
+  </programme>
+  <programme start="20261202013000 +0000" stop="20261202023000 +0000" channel="B4UMusic">
+    <title lang="en">Morning Masala</title>
+    <desc lang="en">A compilation of songs that include evergreen melodies and the latest hits.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910869628_0_20260512T115303533Z_94_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261202023000 +0000" stop="20261202033000 +0000" channel="B4UMusic">
+    <title lang="en">Morning Masala</title>
+    <desc lang="en">A compilation of songs that include evergreen melodies and the latest hits.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910869628_0_20260512T115303533Z_94_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261202033000 +0000" stop="20261202043000 +0000" channel="B4UMusic">
+    <title lang="en">Morning Masala</title>
+    <desc lang="en">A compilation of songs that include evergreen melodies and the latest hits.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910869628_0_20260512T115303533Z_94_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261202043000 +0000" stop="20261202053000 +0000" channel="B4UMusic">
+    <title lang="en">Morning Masala</title>
+    <desc lang="en">A compilation of songs that include evergreen melodies and the latest hits.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910869628_0_20260512T115303533Z_94_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261202012748 +0000" stop="20261202040314 +0000" channel="Bollygold">
+    <title lang="en">Qayamat</title>
+    <desc lang="en">Two close friends turn enemies when one becomes a criminal and the other, an IPS officer. Wronged by his friend, the criminal swears to take revenge once he returns from prison.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2622466694_0_20260305T084558259Z_105_imageprocessorclient-tvplus-linear-584c967455-b7vn5.png" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261202040314 +0000" stop="20261202070332 +0000" channel="Bollygold">
+    <title lang="en">Satyamev Jayate</title>
+    <desc lang="en">An honest police officer is falsely implicated after challenging the political system of his jurisdiction. However, he decides to continue his fight against the system and prove his innocence.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2622466694_0_20260305T084558259Z_105_imageprocessorclient-tvplus-linear-584c967455-b7vn5.png" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261202021414 +0000" stop="20261202044935 +0000" channel="NHBollyFlix">
+    <title lang="en">Tapish</title>
+    <desc lang="en">The story of Lajwanti, who questions in this era of modernization how much have we actually advanced and how much of it is fake imitation of the west. The story of Lajwanti, who questions in this era of modernization how much have we actually advanced and how much of it is fake imitation of the west.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_971795211_0_20250310T012240198Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-q7qks.png" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261202044935 +0000" stop="20261202072403 +0000" channel="NHBollyFlix">
+    <title lang="en">Kitne Door Kitne Paas</title>
+    <desc lang="en">After studying in New York City, Jatin (Fardeen Khan) is returning home to India, where he's set to marry a woman from his hometown. On his flight to Delhi, he meets Karishma (Amrita Arora), coincidentally on her way to her own marriage, and her quick temper instantly sets them at odds. Once in Delhi, the unlikely travel companions find their connecting flight has been cancelled, so Jatin and Karishma must share a long bus ride to Gujarat, discovering each other and themselves in the process.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1000796177_0_20250315T132009080Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-fsk7n.png" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261202013000 +0000" stop="20261202043000 +0000" channel="Pitaara">
+    <title lang="en">Movie Morning-Jatt Brothers</title>
+    <desc lang="en">Starcast-Guri, Jass Manak, Nikeet Dhillon, Swalina</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656223874_0_20260313T095116392Z_65_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261202043000 +0000" stop="20261202073000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Lucky Di Unlucky Story</title>
+    <desc lang="en">Starcast-Gippy Grewal, Surveen Chawla, Binnu Dhillon</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656218605_0_20260313T095116334Z_33_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261202023000 +0000" stop="20261202033000 +0000" channel="PitaaraComedy">
+    <title lang="en">Behind The Beats</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3379441206_0_20260825T073017883Z_103_imageprocessorclient-tvplus-linear-6b56cc9f55-stp2b.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261202033000 +0000" stop="20261202063000 +0000" channel="PitaaraComedy">
+    <title lang="en">Filmy Sawer-Doorbeen</title>
+    <desc lang="en">Starcast-Ninja, Wamiqa Gabbi, Jass Bajwa, Jasmin Bajwa</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3379441201_0_20260825T073019723Z_54_imageprocessorclient-tvplus-linear-6b56cc9f55-stp2b.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261202021002 +0000" stop="20261202045225 +0000" channel="TheMovieClub.in@HD">
+    <title lang="en">Heyy Babyy</title>
+    <desc lang="en">Aarush, Al and Tanmay, three womanisers get the shock of their life when they find a baby girl at their doorstep claiming to be the daughter of one of them. As they try to find her mother, they discover an unexplored side of their own personality.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3590365852_0_20261009T014417141Z_104_imageprocessorclient-tvplus-linear-6b56cc9f55-mx4zz.jpeg" />
+    <rating>
+      <value>13</value>
+    </rating>
+  </programme>
+  <programme start="20261202045225 +0000" stop="20261202072201 +0000" channel="TheMovieClub.in@HD">
+    <title lang="en">Rajjo</title>
+    <desc lang="en">Chandu falls in love with Rajjo, a girl from the red-light district. However, their love faces challenges when Rajjo's area undergoes redevelopment, and they must contend with Hande Bhau, a corporator who has his sights set on Rajjo.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3590280665_0_20261009T014417147Z_109_imageprocessorclient-tvplus-linear-6b56cc9f55-mx4zz.jpeg" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261202035556 +0000" stop="20261202065025 +0000" channel="TheMovieClub.in@Plus2">
+    <title lang="en">Pyar Kiya To Darna Kya</title>
+    <desc lang="en">Suraj, the most popular boy in the university, falls in love with a simple girl Muskan. She too reciprocates his love, but Suraj will have to win the hearts of her brother and uncle to marry Muskan.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3590263103_0_20261009T014417141Z_26_imageprocessorclient-tvplus-linear-6b56cc9f55-mx4zz.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
 </tv>
