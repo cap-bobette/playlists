@@ -31708,4 +31708,186 @@
       <value>8</value>
     </rating>
   </programme>
+  <programme start="20261220013000 +0000" stop="20261220020000 +0000" channel="9XM.in@SD">
+    <title lang="en">9XM</title>
+    <sub-title>Fit Hits</sub-title>
+    <desc lang="en">9XM FIT-HITS is a show of all time super hit Bollywood songs.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1208759399_0_20250423T112703150Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-8hdsx.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261220020000 +0000" stop="20261220023000 +0000" channel="9XM.in@SD">
+    <title lang="en">9XM</title>
+    <sub-title>Fit Hits</sub-title>
+    <desc lang="en">9XM FIT-HITS is a show of all time super hit Bollywood songs.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1208759399_0_20250423T112703150Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-8hdsx.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220030000 +0000" channel="9XM.in@SD">
+    <title lang="en">9XM</title>
+    <sub-title>Fit Hits</sub-title>
+    <desc lang="en">9XM FIT-HITS is a show of all time super hit Bollywood songs.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1208759399_0_20250423T112703150Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-8hdsx.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261220030000 +0000" stop="20261220033000 +0000" channel="9XM.in@SD">
+    <title lang="en">9XM</title>
+    <sub-title>Fit Hits</sub-title>
+    <desc lang="en">9XM FIT-HITS is a show of all time super hit Bollywood songs.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1208759399_0_20250423T112703150Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-8hdsx.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220040000 +0000" channel="9XM.in@SD">
+    <title lang="en">9XM</title>
+    <sub-title>Fit Hits</sub-title>
+    <desc lang="en">9XM FIT-HITS is a show of all time super hit Bollywood songs.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1208759399_0_20250423T112703150Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-8hdsx.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261220040000 +0000" stop="20261220043000 +0000" channel="9XM.in@SD">
+    <title lang="en">9XM</title>
+    <sub-title>Fit Hits</sub-title>
+    <desc lang="en">9XM FIT-HITS is a show of all time super hit Bollywood songs.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1208759399_0_20250423T112703150Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-8hdsx.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220050000 +0000" channel="9XM.in@SD">
+    <title lang="en">9XM</title>
+    <sub-title>Bazillion Views</sub-title>
+    <desc lang="en">The show where you can enjoy the songs that have millions and millions of views. Songs that have a BAZZZZilion views.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1208759183_0_20250423T112703150Z_84_imageprocessorclient-tvplus-linear-b76dd9bbb-8hdsx.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261220050000 +0000" stop="20261220053000 +0000" channel="9XM.in@SD">
+    <title lang="en">9XM</title>
+    <sub-title>Bazillion Views</sub-title>
+    <desc lang="en">The show where you can enjoy the songs that have millions and millions of views. Songs that have a BAZZZZilion views.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1208759183_0_20250423T112703150Z_84_imageprocessorclient-tvplus-linear-b76dd9bbb-8hdsx.jpeg" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220063000 +0000" channel="B4UKadak.in@SD">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3620947358_0_20261015T122514730Z_1_imageprocessorclient-tvplus-linear-6b56cc9f55-nrwxw.jpeg" />
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220063000 +0000" channel="B4UMovies.in@India">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3624273812_0_20261016T061451946Z_101_imageprocessorclient-tvplus-linear-6b56cc9f55-pxzsk.jpeg" />
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220023000 +0000" channel="B4UMusic">
+    <title lang="en">Morning Masala</title>
+    <desc lang="en">A compilation of songs that include evergreen melodies and the latest hits.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910869628_0_20260512T115303533Z_94_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220033000 +0000" channel="B4UMusic">
+    <title lang="en">Morning Masala</title>
+    <desc lang="en">A compilation of songs that include evergreen melodies and the latest hits.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910869628_0_20260512T115303533Z_94_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220043000 +0000" channel="B4UMusic">
+    <title lang="en">Morning Masala</title>
+    <desc lang="en">A compilation of songs that include evergreen melodies and the latest hits.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910869628_0_20260512T115303533Z_94_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220053000 +0000" channel="B4UMusic">
+    <title lang="en">Morning Masala</title>
+    <desc lang="en">A compilation of songs that include evergreen melodies and the latest hits.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910869628_0_20260512T115303533Z_94_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261220030740 +0000" stop="20261220055833 +0000" channel="Bollygold">
+    <title lang="en">Tum Haseen Main Jawan</title>
+    <desc lang="en">A navy officer who has had a number of affairs with attractive young women meets a beautiful girl and falls in love. Though she loves him in return, another admirer of hers tells the officer that she is deceiving him and is the mother of a child.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2622466694_0_20260305T084558259Z_105_imageprocessorclient-tvplus-linear-584c967455-b7vn5.png" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261220030130 +0000" stop="20261220062620 +0000" channel="NHBollyFlix">
+    <title lang="en">Lajja</title>
+    <desc lang="en">The Film follows four women from different backgrounds in India as they unite to fight against misogyny and violence in their society. Forced marriage, domestic abuse, and honor killings are just some of the struggles they face. Through their determination, they discover the strength of the human spirit, inspiring others to join their fight for justice. With a powerful cast and storyline, sheds light on important social issues and the fight for women's rights. Will these women succeed in creating a better future for themselves and future generations?</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_959469097_0_20250307T162038794Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-7njgf.png" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261220013000 +0000" stop="20261220043000 +0000" channel="Pitaara">
+    <title lang="en">Movie Morning-High End Yaariyan</title>
+    <desc lang="en">Starcast-Jassi Gill, Ranjit Bawa, Ninja, Navneet Kaur Dhillon, Muskan Sethi, Aarushi Sharma</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656223874_0_20260313T095116392Z_65_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261220043000 +0000" stop="20261220073000 +0000" channel="Pitaara">
+    <title lang="en">Movie Brunch-Jhalle</title>
+    <desc lang="en">Starcast-Binnu Dhillon, Sargun Mehta, Pavan Malhotra, Jatinder Kaur, Harby Sangha, Banninder Bunny And Gurinder Dimmpy</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656218605_0_20260313T095116334Z_33_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261220023000 +0000" stop="20261220033000 +0000" channel="PitaaraComedy">
+    <title lang="en">Behind The Beats</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3379441206_0_20260825T073017883Z_103_imageprocessorclient-tvplus-linear-6b56cc9f55-stp2b.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261220033000 +0000" stop="20261220063000 +0000" channel="PitaaraComedy">
+    <title lang="en">Filmy Sawer-Jee Ve Sohneya Jee</title>
+    <desc lang="en">Starcast-Imran Abbas, Simi Chahl, Mintu Kapa, Udaya Vakati, Brian Shaw, Aman Bal, Swaraj Sandhu</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3379441201_0_20260825T073019723Z_54_imageprocessorclient-tvplus-linear-6b56cc9f55-stp2b.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261220013934 +0000" stop="20261220041837 +0000" channel="TheMovieClub.in@HD">
+    <title lang="en">Kidnap</title>
+    <desc lang="en">Vikrant Raina, one of the richest men in the world, realises that his daughter has been kidnapped but the kidnapper does not want money. Instead, he wants Vikrant to carry out a series of deadly tasks so that he could settle an old score with him.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912310721_0_20261215T071950659Z_91_imageprocessorclient-tvplus-linear-5c7d889c66-2v8pz.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261220041837 +0000" stop="20261220062934 +0000" channel="TheMovieClub.in@HD">
+    <title lang="en">Hello Hum Lallan Bol Rahe Hain</title>
+    <desc lang="en">Lallan, a security guard, loves Saroja, who is supposed to get married to an older man for money. However, while convincing her to change her mind, he finds out another shocking fact about her.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912404393_0_20261215T071950659Z_89_imageprocessorclient-tvplus-linear-5c7d889c66-2v8pz.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261220023715 +0000" stop="20261220051619 +0000" channel="TheMovieClub.in@Plus2">
+    <title lang="en">Dum</title>
+    <desc lang="en">When a diligent aspiring policeman named Uday realises that his superior is a corrupt man, he takes it upon himself to fight corruption, so even if it means putting at risk his life and his dream of becoming an officer.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912403182_3_20261215T071950831Z_18_imageprocessorclient-tvplus-linear-5c7d889c66-n75rc.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261220051619 +0000" stop="20261220071857 +0000" channel="TheMovieClub.in@Plus2">
+    <title lang="en">Ab Tak Chappan 2</title>
+    <desc lang="en">A retired encounter specialist Sadhu Agashe returns to his job to fight a crime wave that was once responsible for leaving his son without a mother.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912280172_0_20261215T071950758Z_50_imageprocessorclient-tvplus-linear-5c7d889c66-2v8pz.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
 </tv>
