@@ -31277,4 +31277,124 @@
       <value>8</value>
     </rating>
   </programme>
+  <programme start="20261223213000 +0000" stop="20261224003000 +0000" channel="B4UKadak.in@SD">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3620947358_0_20261015T122514730Z_1_imageprocessorclient-tvplus-linear-6b56cc9f55-nrwxw.jpeg" />
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224033000 +0000" channel="B4UKadak.in@SD">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3620947358_0_20261015T122514730Z_1_imageprocessorclient-tvplus-linear-6b56cc9f55-nrwxw.jpeg" />
+  </programme>
+  <programme start="20261223195700 +0000" stop="20261223223000 +0000" channel="B4UMovies.in@India">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3624273812_0_20261016T061451946Z_101_imageprocessorclient-tvplus-linear-6b56cc9f55-pxzsk.jpeg" />
+  </programme>
+  <programme start="20261223223000 +0000" stop="20261224003000 +0000" channel="B4UMovies.in@India">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3624273812_0_20261016T061451946Z_101_imageprocessorclient-tvplus-linear-6b56cc9f55-pxzsk.jpeg" />
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224033000 +0000" channel="B4UMovies.in@India">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3624273812_0_20261016T061451946Z_101_imageprocessorclient-tvplus-linear-6b56cc9f55-pxzsk.jpeg" />
+  </programme>
+  <programme start="20261223203000 +0000" stop="20261223233000 +0000" channel="B4UMusic">
+    <title lang="en">Bajao</title>
+    <desc lang="en">The hottest Hindi chartbusters of the season!</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910870047_0_20260512T115303328Z_1_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261223233000 +0000" stop="20261224013000 +0000" channel="B4UMusic">
+    <title lang="en">Awaaz De Kahan Hai</title>
+    <desc lang="en">Compilation of classic hit Hindi film songs.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3427462411_0_20260904T115300509Z_84_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+  </programme>
+  <programme start="20261223200308 +0000" stop="20261223223452 +0000" channel="Bollygold">
+    <title lang="en">Karishma</title>
+    <desc lang="en">A photographer joins up with a group of supermodels, who are sent abroad by a businessman. However, all is not as it seems as other models in similar situations keep showing up dead under suspicious circumstances.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2622466694_0_20260305T084558259Z_105_imageprocessorclient-tvplus-linear-584c967455-b7vn5.png" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261223223452 +0000" stop="20261224013718 +0000" channel="Bollygold">
+    <title lang="en">Hasina Maan Jayegi</title>
+    <desc lang="en">Rakesh and Kamal, doppelgangers of one another, fall for the same woman, Archana. However, when their petty rivalry evolves into something more sinister, she must find her true love.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2622466694_0_20260305T084558259Z_105_imageprocessorclient-tvplus-linear-584c967455-b7vn5.png" />
+    <rating>
+      <value>3</value>
+    </rating>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261224003000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656218511_0_20260313T095116715Z_35_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224013000 +0000" channel="Pitaara">
+    <title lang="en">Morning Hit Beats</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656218510_0_20260313T095116297Z_105_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261223220000 +0000" stop="20261224003000 +0000" channel="PitaaraComedy">
+    <title lang="en">Behind The Beats</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3379441206_0_20260825T073017883Z_103_imageprocessorclient-tvplus-linear-6b56cc9f55-stp2b.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261224003000 +0000" stop="20261224023000 +0000" channel="PitaaraComedy">
+    <title lang="en">Morning Hit Beats</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656218510_0_20260313T095116297Z_105_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261223202638 +0000" stop="20261223220622 +0000" channel="TheMovieClub.in@HD">
+    <title lang="en">RAGHINI MMS 2</title>
+    <desc lang="en">Short Description</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3920805972_0_20261217T005039011Z_110_imageprocessorclient-tvplus-linear-5c7d889c66-d257f.jpeg" />
+  </programme>
+  <programme start="20261223220622 +0000" stop="20261224002319 +0000" channel="TheMovieClub.in@HD">
+    <title lang="en">One Day: Justice Delivered</title>
+    <desc lang="en">A judge bound by law has to pass unfair judgments on some criminal cases due to lack of evidence. After retirement, he becomes a vigilante and decides to punish the crooks who walk free.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912382406_0_20261215T071950659Z_108_imageprocessorclient-tvplus-linear-5c7d889c66-2v8pz.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261224002319 +0000" stop="20261224032234 +0000" channel="TheMovieClub.in@HD">
+    <title lang="en">Fun2ssh</title>
+    <desc lang="en">Three men Vikram, Ajay and John D'Souza are accused of stealing the crown of Emperor Babushah and, whilst on the run, they are transported back to the 10th century. Now they must not only prove their innocence but also return to the 21st century.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3925648545_0_20261218T005435814Z_108_imageprocessorclient-tvplus-linear-5c7d889c66-wrp8n.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261223211846 +0000" stop="20261224001357 +0000" channel="TheMovieClub.in@Plus2">
+    <title lang="en">Pyar Kiya To Darna Kya</title>
+    <desc lang="en">Suraj, the most popular boy in the university, falls in love with a simple girl Muskan. She too reciprocates his love, but Suraj will have to win the hearts of her brother and uncle to marry Muskan.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912310722_1_20261215T071950787Z_57_imageprocessorclient-tvplus-linear-5c7d889c66-vz76n.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261224001357 +0000" stop="20261224030218 +0000" channel="TheMovieClub.in@Plus2">
+    <title lang="en">D-Day</title>
+    <desc lang="en">Undercover agent Wali Khan and his team target D-Company's leader, Goldman. Facing betrayals and danger, they stage a bold escape into India, reshaping the underworld's power dynamics.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912360905_4_20261215T071951470Z_57_imageprocessorclient-tvplus-linear-5c7d889c66-rp6h8.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
 </tv>
