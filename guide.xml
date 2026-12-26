@@ -31171,4 +31171,48 @@
       <value>8</value>
     </rating>
   </programme>
+  <programme start="20261226213000 +0000" stop="20261227003000 +0000" channel="B4UMovies.in@India">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3624273812_0_20261016T061451946Z_101_imageprocessorclient-tvplus-linear-6b56cc9f55-pxzsk.jpeg" />
+  </programme>
+  <programme start="20261227003000 +0000" stop="20261227033000 +0000" channel="B4UMovies.in@India">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3624273812_0_20261016T061451946Z_101_imageprocessorclient-tvplus-linear-6b56cc9f55-pxzsk.jpeg" />
+  </programme>
+  <programme start="20261226233000 +0000" stop="20261227013000 +0000" channel="B4UMusic">
+    <title lang="en">Awaaz De Kahan Hai</title>
+    <desc lang="en">Compilation of classic hit Hindi film songs.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3427462411_0_20260904T115300509Z_84_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+  </programme>
+  <programme start="20261227013000 +0000" stop="20261227023000 +0000" channel="B4UMusic">
+    <title lang="en">Morning Masala</title>
+    <desc lang="en">Wake up to the best of the contemporary Bollywood tracks.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_1444432086_0_20250604T115539032Z_49_imageprocessorclient-tvplus-linear-b76dd9bbb-n7vx6.jpeg" />
+  </programme>
+  <programme start="20261226210320 +0000" stop="20261226232519 +0000" channel="NHBollyFlix">
+    <title lang="en">Do Jism Ek Jaan Hain Hum</title>
+    <desc lang="en">Rano, a beautiful girl, falls in love with Karan, who is an official in the village. They want to get married, but her father refuses.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_982441635_0_20250312T032040063Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-6g687.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261226232519 +0000" stop="20261227014551 +0000" channel="NHBollyFlix">
+    <title lang="en">EMI Liya Hai To Chukana Padega</title>
+    <desc lang="en">A film that tells the story of a group of people who fall prey to credit card debt and are struggling to repay their loans. They come together to form a support group and devise a plan to fight against the corrupt practices of the credit card companies. The movie highlights the consequences of reckless spending and the importance of financial literacy in an engaging and thought-provoking plot.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_962692275_0_20250308T071811024Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-gph6v.png" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261227014551 +0000" stop="20261227035328 +0000" channel="NHBollyFlix">
+    <title lang="en">Desi Boyz</title>
+    <desc lang="en">A comedy-drama film about two friends, who lose their jobs during the recession. They decide to become male escorts to make ends meet, hiding their new profession from their families. However, their lives become more complicated when they fall in love and have to deal with the consequences of their new careers. Their lives take a turn when their secret is exposed, leading to a series of comical situations and misunderstandings.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_962992249_0_20250308T091810176Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-bpgg8.png" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
 </tv>
