@@ -25914,4 +25914,110 @@
       <value>8</value>
     </rating>
   </programme>
+  <programme start="20261228210500 +0000" stop="20261229003000 +0000" channel="B4UKadak.in@SD">
+    <title lang="en">Naya Din Nai Raat</title>
+    <desc lang="en">Sushma runs away from her marriage and meets nine men, each with a distinct facet of life.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_1674436227_0_20250713T123516958Z_1_imageprocessorclient-tvplus-linear-d7c8c765b-9jwgh.jpeg" />
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229033000 +0000" channel="B4UKadak.in@SD">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3620947358_0_20261015T122514730Z_1_imageprocessorclient-tvplus-linear-6b56cc9f55-nrwxw.jpeg" />
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229033000 +0000" channel="B4UMovies.in@India">
+    <title lang="en">Movie</title>
+    <desc lang="en">Bringing the best in cinema.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3624273812_0_20261016T061451946Z_101_imageprocessorclient-tvplus-linear-6b56cc9f55-pxzsk.jpeg" />
+  </programme>
+  <programme start="20261228203000 +0000" stop="20261228233000 +0000" channel="B4UMusic">
+    <title lang="en">Bajao</title>
+    <desc lang="en">The hottest Hindi chartbusters of the season!</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_2910870047_0_20260512T115303328Z_1_imageprocessorclient-tvplus-linear-65bb79cc48-mv99s.jpeg" />
+  </programme>
+  <programme start="20261228233000 +0000" stop="20261229013000 +0000" channel="B4UMusic">
+    <title lang="en">Awaaz De Kahan Hai</title>
+    <desc lang="en">Compilation of classic hit Hindi film songs.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQO570425A_3427462411_0_20260904T115300509Z_84_imageprocessorclient-tvplus-linear-6b56cc9f55-tqrh6.jpeg" />
+  </programme>
+  <programme start="20261228212019 +0000" stop="20261228233459 +0000" channel="NHBollyFlix">
+    <title lang="en">Call For Fun</title>
+    <desc lang="en">Call For Fun is an edgy, coming of age laughathon revolving around the escapades of a young boy who takes over the reins of his father's business and faces a vortex of misadventures - mafia threats to client losses.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_987977838_0_20250313T032155282Z_1_imageprocessorclient-tvplus-linear-b76dd9bbb-kskgs.jpeg" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261228233459 +0000" stop="20261229015238 +0000" channel="NHBollyFlix">
+    <title lang="en">No Smoking</title>
+    <desc lang="en">A heavily addicted smoker is unprepared for the true price he must pay when he asks a guru's help to kick the habit.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_1700032799_0_20250717T153525027Z_1_imageprocessorclient-tvplus-linear-d7c8c765b-wpdbd.png" />
+    <rating>
+      <value>NA</value>
+    </rating>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261229003000 +0000" channel="Pitaara">
+    <title lang="en">Speaker Kharke</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656218511_0_20260313T095116715Z_35_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229013000 +0000" channel="Pitaara">
+    <title lang="en">Morning Hit Beats</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656218510_0_20260313T095116297Z_105_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261228220000 +0000" stop="20261229003000 +0000" channel="PitaaraComedy">
+    <title lang="en">Family Time-Mittran Da Challeya Truck Ni</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3379441206_0_20260825T073017883Z_103_imageprocessorclient-tvplus-linear-6b56cc9f55-stp2b.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261229003000 +0000" stop="20261229023000 +0000" channel="PitaaraComedy">
+    <title lang="en">Family Time-Ardab Mutiyaran</title>
+    <desc lang="en">Punjabi Movie Songs</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_2656218510_0_20260313T095116297Z_105_imageprocessorclient-tvplus-linear-584c967455-fwhrz.png" />
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261228201712 +0000" stop="20261228230715 +0000" channel="TheMovieClub.in@HD">
+    <title lang="en">Tango Charlie</title>
+    <desc lang="en">Tarun, a BSF officer, along with his battalion gets deployed to Kargil when a war between India and Pakistan breaks out. This is where Tarun faces the life-threatening challenge.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912403275_5_20261215T071951064Z_26_imageprocessorclient-tvplus-linear-5c7d889c66-jbvhj.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261228230715 +0000" stop="20261229015658 +0000" channel="TheMovieClub.in@HD">
+    <title lang="en">D-Day</title>
+    <desc lang="en">Undercover agent Wali Khan and his team target D-Company's leader, Goldman. Facing betrayals and danger, they stage a bold escape into India, reshaping the underworld's power dynamics.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912360905_4_20261215T071951470Z_57_imageprocessorclient-tvplus-linear-5c7d889c66-rp6h8.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261228215305 +0000" stop="20261229004813 +0000" channel="TheMovieClub.in@Plus2">
+    <title lang="en">Phir Hera Pheri</title>
+    <desc lang="en">The lives of three men changes overnight when they lose all the money they invested in a scam. Now, they must find another way to repay the dreaded loan sharks or face their death.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912309640_0_20261215T071950659Z_65_imageprocessorclient-tvplus-linear-5c7d889c66-2v8pz.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
+  <programme start="20261229004813 +0000" stop="20261229025929 +0000" channel="TheMovieClub.in@Plus2">
+    <title lang="en">Mp3</title>
+    <sub-title>Mera Pehla Pehla Pyar</sub-title>
+    <desc lang="en">A businessman's son and a London-returned girl meet in school and develop feelings for each other, but a misunderstanding following a car accident tears them apart.</desc>
+    <icon src="https://tvpnlogopus.samsungcloud.tv/platform/image/contents/vc/00/LINEAR/IN_USQT620324A_3912382405_1_20261215T071950787Z_78_imageprocessorclient-tvplus-linear-5c7d889c66-vz76n.jpeg" />
+    <rating>
+      <value>8</value>
+    </rating>
+  </programme>
 </tv>
